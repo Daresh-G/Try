@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady AI – Project Brief Intelligence Platform",
+  "description": "From Vague Requests to Clear Project Plans. Transform unstructured client requests into structured, evidence-backed, editable project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
